@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-START_URL = "https://meetwillo.app/articles/"
+START_URL = ""
 HEADLESS = True
 TIMEOUT = 60000  # Playwright timeout in milliseconds
 MAX_CONCURRENT_PAGES = 5
